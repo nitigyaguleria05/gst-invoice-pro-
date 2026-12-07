@@ -1,0 +1,21 @@
+Pages (6):
+• index.html opens the app.
+• app.html is the main app: billing, invoices, Bulk Orders and settings.
+• login.html is the login and sign-up page.
+• track.html is the public tracking page.
+• driver.html is the driver's GPS page.
+• 404.html is the "page not found" page.
+• Code (6):
+• script.js holds the GST maths, invoices, PDF and login.
+• orders.js handles order storage, route distances, GPS and the clock.
+• orders-app.js is the Bulk Orders screen.
+• dots.js draws the dot background.
+• styles.css holds the shared styles.
+• sw.js lets the site work offline.
+• Setup (8):
+• firebase-config.js connects the site to your Firebase project.
+• firestore.rules holds the database security rules.
+• FIREBASE_SETUP.md is the Firebase setup guide.
+• _redirects gives Netlify short links like /app.
+• manifest.json and icon.svg let people install it as an app.
+• README.md is new today.
